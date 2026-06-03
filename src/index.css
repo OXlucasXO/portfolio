@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-brand-sky: #99DAFF;
+  --color-brand-primary: #6895FD;
+  --color-brand-navy: #001F65;
+  --color-brand-medium: #4A8DDB;
+  --color-page-bg: #F8FAFC;
+  --color-card-bg: #FFFFFF;
+
+  /* Layout & Geometry Tokens */
+  --radius-brand: 12px;
+  --spacing-brand-v: 8px;  /* Maps to py-brand-v */
+  --spacing-brand-h: 12px; /* Maps to px-brand-h */
+
+  /* Default Font */
+  --font-inter: "Inter", sans-serif;
+}
